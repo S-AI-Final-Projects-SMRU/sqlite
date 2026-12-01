@@ -1,4 +1,4 @@
-# pascals-triangle: canonical case rationale
+# pascals-triangle: case rationale
 
 Source: `exercises/practice/pascals-triangle/.meta/tests.toml`
 Reference: `exercises/practice/pascals-triangle/.meta/example.sql`
