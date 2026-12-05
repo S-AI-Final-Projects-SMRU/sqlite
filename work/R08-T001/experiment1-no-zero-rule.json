@@ -1,0 +1,66 @@
+[
+  {
+    "name": "zero rows",
+    "status": "fail",
+    "message": "Result for 0 is:\n1\nbut should be:\n",
+    "output": null,
+    "test_code": null,
+    "task_id": null
+  },
+  {
+    "name": "single row",
+    "status": "pass",
+    "message": null,
+    "output": null,
+    "test_code": null,
+    "task_id": null
+  },
+  {
+    "name": "two rows",
+    "status": "pass",
+    "message": null,
+    "output": null,
+    "test_code": null,
+    "task_id": null
+  },
+  {
+    "name": "three rows",
+    "status": "pass",
+    "message": null,
+    "output": null,
+    "test_code": null,
+    "task_id": null
+  },
+  {
+    "name": "four rows",
+    "status": "pass",
+    "message": null,
+    "output": null,
+    "test_code": null,
+    "task_id": null
+  },
+  {
+    "name": "five rows",
+    "status": "pass",
+    "message": null,
+    "output": null,
+    "test_code": null,
+    "task_id": null
+  },
+  {
+    "name": "six rows",
+    "status": "pass",
+    "message": null,
+    "output": null,
+    "test_code": null,
+    "task_id": null
+  },
+  {
+    "name": "ten rows",
+    "status": "pass",
+    "message": null,
+    "output": null,
+    "test_code": null,
+    "task_id": null
+  }
+]

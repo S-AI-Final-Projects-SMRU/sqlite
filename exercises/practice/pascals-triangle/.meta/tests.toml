@@ -11,12 +11,15 @@
 
 [9920ce55-9629-46d5-85d6-4201f4a4234d]
 description = "zero rows"
+comment = "Input 0 must give empty. Catches code whose loop always starts at 1 and wrongly gives 1."
 
 [70d643ce-a46d-4e93-af58-12d88dd01f21]
 description = "single row"
+comment = "Input 1 must give only 1. Catches code that counts one step too far and adds an extra row."
 
 [a6e5a2a2-fc9a-4b47-9f4f-ed9ad9fbe4bd]
 description = "two rows"
+comment = "Input 2 must give 1 and 1 1 on separate lines. Catches code that joins rows with the wrong separator."
 
 [97206a99-79ba-4b04-b1c5-3c0fa1e16925]
 description = "three rows"

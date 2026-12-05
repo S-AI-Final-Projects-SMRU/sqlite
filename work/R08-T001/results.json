@@ -1,0 +1,247 @@
+{
+  "config": {
+    "solution": "pascals-triangle.sql",
+    "test": "pascals-triangle_test.sql",
+    "example": ".meta/example.sql"
+  },
+  "toml_counts": {
+    "included": 8,
+    "excluded": 0
+  },
+  "reference": [
+    {
+      "name": "zero rows",
+      "status": "pass",
+      "message": null
+    },
+    {
+      "name": "single row",
+      "status": "pass",
+      "message": null
+    },
+    {
+      "name": "two rows",
+      "status": "pass",
+      "message": null
+    },
+    {
+      "name": "three rows",
+      "status": "pass",
+      "message": null
+    },
+    {
+      "name": "four rows",
+      "status": "pass",
+      "message": null
+    },
+    {
+      "name": "five rows",
+      "status": "pass",
+      "message": null
+    },
+    {
+      "name": "six rows",
+      "status": "pass",
+      "message": null
+    },
+    {
+      "name": "ten rows",
+      "status": "pass",
+      "message": null
+    }
+  ],
+  "stub": [
+    {
+      "name": "zero rows",
+      "status": "pass",
+      "message": null
+    },
+    {
+      "name": "single row",
+      "status": "fail",
+      "message": "Result for 1 is:\n\nbut should be:\n1"
+    },
+    {
+      "name": "two rows",
+      "status": "fail",
+      "message": "Result for 2 is:\n\nbut should be:\n1\n1 1"
+    },
+    {
+      "name": "three rows",
+      "status": "fail",
+      "message": "Result for 3 is:\n\nbut should be:\n1\n1 1\n1 2 1"
+    },
+    {
+      "name": "four rows",
+      "status": "fail",
+      "message": "Result for 4 is:\n\nbut should be:\n1\n1 1\n1 2 1\n1 3 3 1"
+    },
+    {
+      "name": "five rows",
+      "status": "fail",
+      "message": "Result for 5 is:\n\nbut should be:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1"
+    },
+    {
+      "name": "six rows",
+      "status": "fail",
+      "message": "Result for 6 is:\n\nbut should be:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1"
+    },
+    {
+      "name": "ten rows",
+      "status": "fail",
+      "message": "Result for 10 is:\n\nbut should be:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n1 6 15 20 15 6 1\n1 7 21 35 35 21 7 1\n1 8 28 56 70 56 28 8 1\n1 9 36 84 126 126 84 36 9 1"
+    }
+  ],
+  "mutants": [
+    {
+      "case": "zero rows",
+      "change": "removed the UPDATE ... WHERE input = 0 fix",
+      "first_failing_case": "zero rows",
+      "actual_message": "Result for 0 is:\n1\nbut should be:\n",
+      "results": [
+        {
+          "name": "zero rows",
+          "status": "fail",
+          "message": "Result for 0 is:\n1\nbut should be:\n"
+        },
+        {
+          "name": "single row",
+          "status": "pass",
+          "message": null
+        },
+        {
+          "name": "two rows",
+          "status": "pass",
+          "message": null
+        },
+        {
+          "name": "three rows",
+          "status": "pass",
+          "message": null
+        },
+        {
+          "name": "four rows",
+          "status": "pass",
+          "message": null
+        },
+        {
+          "name": "five rows",
+          "status": "pass",
+          "message": null
+        },
+        {
+          "name": "six rows",
+          "status": "pass",
+          "message": null
+        },
+        {
+          "name": "ten rows",
+          "status": "pass",
+          "message": null
+        }
+      ]
+    },
+    {
+      "case": "single row",
+      "change": "loop stop changed from k < input to k <= input",
+      "first_failing_case": "single row",
+      "actual_message": "Result for 1 is:\n1\n1 1\nbut should be:\n1",
+      "results": [
+        {
+          "name": "zero rows",
+          "status": "pass",
+          "message": null
+        },
+        {
+          "name": "single row",
+          "status": "fail",
+          "message": "Result for 1 is:\n1\n1 1\nbut should be:\n1"
+        },
+        {
+          "name": "two rows",
+          "status": "fail",
+          "message": "Result for 2 is:\n1\n1 1\n1 2 1\nbut should be:\n1\n1 1"
+        },
+        {
+          "name": "three rows",
+          "status": "fail",
+          "message": "Result for 3 is:\n1\n1 1\n1 2 1\n1 3 3 1\nbut should be:\n1\n1 1\n1 2 1"
+        },
+        {
+          "name": "four rows",
+          "status": "fail",
+          "message": "Result for 4 is:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\nbut should be:\n1\n1 1\n1 2 1\n1 3 3 1"
+        },
+        {
+          "name": "five rows",
+          "status": "fail",
+          "message": "Result for 5 is:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\nbut should be:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1"
+        },
+        {
+          "name": "six rows",
+          "status": "fail",
+          "message": "Result for 6 is:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n1 6 15 20 15 6 1\nbut should be:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1"
+        },
+        {
+          "name": "ten rows",
+          "status": "fail",
+          "message": "Result for 10 is:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n1 6 15 20 15 6 1\n1 7 21 35 35 21 7 1\n1 8 28 56 70 56 28 8 1\n1 9 36 84 126 126 84 36 9 1\n1 10 45 120 210 252 210 120 45 10 1\nbut should be:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n1 6 15 20 15 6 1\n1 7 21 35 35 21 7 1\n1 8 28 56 70 56 28 8 1\n1 9 36 84 126 126 84 36 9 1"
+        }
+      ]
+    },
+    {
+      "case": "two rows",
+      "change": "row separator char(10) changed to ' | '",
+      "first_failing_case": "two rows",
+      "actual_message": "Result for 2 is:\n1 | 1 1\nbut should be:\n1\n1 1",
+      "results": [
+        {
+          "name": "zero rows",
+          "status": "pass",
+          "message": null
+        },
+        {
+          "name": "single row",
+          "status": "pass",
+          "message": null
+        },
+        {
+          "name": "two rows",
+          "status": "fail",
+          "message": "Result for 2 is:\n1 | 1 1\nbut should be:\n1\n1 1"
+        },
+        {
+          "name": "three rows",
+          "status": "fail",
+          "message": "Result for 3 is:\n1 | 1 1 | 1 2 1\nbut should be:\n1\n1 1\n1 2 1"
+        },
+        {
+          "name": "four rows",
+          "status": "fail",
+          "message": "Result for 4 is:\n1 | 1 1 | 1 2 1 | 1 3 3 1\nbut should be:\n1\n1 1\n1 2 1\n1 3 3 1"
+        },
+        {
+          "name": "five rows",
+          "status": "fail",
+          "message": "Result for 5 is:\n1 | 1 1 | 1 2 1 | 1 3 3 1 | 1 4 6 4 1\nbut should be:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1"
+        },
+        {
+          "name": "six rows",
+          "status": "fail",
+          "message": "Result for 6 is:\n1 | 1 1 | 1 2 1 | 1 3 3 1 | 1 4 6 4 1 | 1 5 10 10 5 1\nbut should be:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1"
+        },
+        {
+          "name": "ten rows",
+          "status": "fail",
+          "message": "Result for 10 is:\n1 | 1 1 | 1 2 1 | 1 3 3 1 | 1 4 6 4 1 | 1 5 10 10 5 1 | 1 6 15 20 15 6 1 | 1 7 21 35 35 21 7 1 | 1 8 28 56 70 56 28 8 1 | 1 9 36 84 126 126 84 36 9 1\nbut should be:\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n1 6 15 20 15 6 1\n1 7 21 35 35 21 7 1\n1 8 28 56 70 56 28 8 1\n1 9 36 84 126 126 84 36 9 1"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "sqlite3": "3.54.0 2026-04-09 12:25:13 8fa8248e303219400c646a885e36dfc52eae33d83f4412e3f369b2be5373aapl (64-bit)",
+    "python": "3.14.6",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O"
+  },
+  "failures": []
+}
