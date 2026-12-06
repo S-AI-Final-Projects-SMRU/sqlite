@@ -1,0 +1,47 @@
+{
+  "config": {
+    "solution": [
+      "high-scores.sql"
+    ],
+    "test": [
+      "high-scores_test.sql"
+    ],
+    "example": [
+      ".meta/example.sql"
+    ],
+    "editor": [
+      "data_results.csv",
+      "data_scores.csv"
+    ]
+  },
+  "reference": {
+    "passed": 12,
+    "total": 12
+  },
+  "mutant": {
+    "change": "SELECT -> SELECT DISTINCT when building the sorted top-three list",
+    "passed": 11,
+    "total": 12,
+    "failing": [
+      {
+        "name": "Personal top when there is a tie",
+        "message": "Result for \"Personal top when there is a tie\" is <40,30,20> but should be <40,40,30>"
+      }
+    ]
+  },
+  "smallest_input": {
+    "scores": [
+      40,
+      40
+    ],
+    "expected": "40,40",
+    "original": "40,40",
+    "mutant": "40"
+  },
+  "tools": {
+    "sqlite3": "3.54.0 2026-04-09 12:25:13 8fa8248e303219400c646a885e36dfc52eae33d83f4412e3f369b2be5373aapl (64-bit)",
+    "python": "3.14.6",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O"
+  },
+  "failures": []
+}
