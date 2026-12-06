@@ -1,0 +1,69 @@
+{
+  "exercise": "sieve",
+  "checks": [
+    {
+      "ok": true,
+      "check": "problem-specifications found (/Users/samakshsadh/.cache/exercism/configlet/problem-specifications/exercises/sieve/canonical-data.json)"
+    },
+    {
+      "ok": true,
+      "check": "per-exercise templates present: template.create_test_table.j2, template.data.j2"
+    },
+    {
+      "ok": true,
+      "check": "run 1: bin/generate_tests exit code 0 (got 0) "
+    },
+    {
+      "ok": true,
+      "check": "run 1: produced create_test_table.sql, data.csv"
+    },
+    {
+      "ok": true,
+      "check": "run 2: bin/generate_tests exit code 0 (got 0) "
+    },
+    {
+      "ok": true,
+      "check": "run 2: produced create_test_table.sql, data.csv"
+    },
+    {
+      "ok": true,
+      "check": "create_test_table.sql: run 1 == run 2 (no timestamp or other difference)"
+    },
+    {
+      "ok": true,
+      "check": "create_test_table.sql: regenerated == committed file"
+    },
+    {
+      "ok": true,
+      "check": "data.csv: run 1 == run 2 (no timestamp or other difference)"
+    },
+    {
+      "ok": true,
+      "check": "data.csv: regenerated == committed file"
+    },
+    {
+      "ok": true,
+      "check": "cases to generate: 5 (must not be zero)"
+    },
+    {
+      "ok": true,
+      "check": "create_test_table.sql has all 5 included cases, in canonical order"
+    },
+    {
+      "ok": true,
+      "check": "data.csv has 5 rows (one per case)"
+    }
+  ],
+  "problem_specifications_commit": "81954f9",
+  "templates": [
+    "template.create_test_table.j2",
+    "template.data.j2"
+  ],
+  "counts": {
+    "canonical": 5,
+    "included_in_tests_toml": 5,
+    "in_create_test_table": 5,
+    "data_csv_rows": 5
+  },
+  "result": "PASS"
+}
