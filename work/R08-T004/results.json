@@ -1,0 +1,141 @@
+{
+  "config": {
+    "solution": [
+      "triangle.sql"
+    ],
+    "test": [
+      "triangle_test.sql"
+    ],
+    "example": [
+      ".meta/example.sql"
+    ]
+  },
+  "cases": [
+    {
+      "input": "equilateral,2.0,2.0,2.0",
+      "before": "1",
+      "after": "1"
+    },
+    {
+      "input": "equilateral,2.0,3.0,2.0",
+      "before": "0",
+      "after": "0"
+    },
+    {
+      "input": "equilateral,5.0,4.0,6.0",
+      "before": "0",
+      "after": "0"
+    },
+    {
+      "input": "equilateral,0.0,0.0,0.0",
+      "before": "0",
+      "after": "0"
+    },
+    {
+      "input": "equilateral,0.5,0.5,0.5",
+      "before": "1",
+      "after": "1"
+    },
+    {
+      "input": "isosceles,3.0,4.0,4.0",
+      "before": "1",
+      "after": "1"
+    },
+    {
+      "input": "isosceles,4.0,4.0,3.0",
+      "before": "1",
+      "after": "1"
+    },
+    {
+      "input": "isosceles,4.0,3.0,4.0",
+      "before": "1",
+      "after": "1"
+    },
+    {
+      "input": "isosceles,4.0,4.0,4.0",
+      "before": "1",
+      "after": "1"
+    },
+    {
+      "input": "isosceles,2.0,3.0,4.0",
+      "before": "0",
+      "after": "0"
+    },
+    {
+      "input": "isosceles,1.0,1.0,3.0",
+      "before": "0",
+      "after": "0"
+    },
+    {
+      "input": "isosceles,1.0,3.0,1.0",
+      "before": "0",
+      "after": "0"
+    },
+    {
+      "input": "isosceles,3.0,1.0,1.0",
+      "before": "0",
+      "after": "0"
+    },
+    {
+      "input": "isosceles,0.5,0.4,0.5",
+      "before": "1",
+      "after": "1"
+    },
+    {
+      "input": "scalene,5.0,4.0,6.0",
+      "before": "1",
+      "after": "1"
+    },
+    {
+      "input": "scalene,4.0,4.0,4.0",
+      "before": "0",
+      "after": "0"
+    },
+    {
+      "input": "scalene,4.0,4.0,3.0",
+      "before": "0",
+      "after": "0"
+    },
+    {
+      "input": "scalene,3.0,4.0,3.0",
+      "before": "0",
+      "after": "0"
+    },
+    {
+      "input": "scalene,4.0,3.0,3.0",
+      "before": "0",
+      "after": "0"
+    },
+    {
+      "input": "scalene,7.0,3.0,2.0",
+      "before": "0",
+      "after": "0"
+    },
+    {
+      "input": "scalene,0.5,0.4,0.6",
+      "before": "1",
+      "after": "1"
+    }
+  ],
+  "extra_inputs": {
+    "side_values": [
+      -2,
+      -1,
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      3,
+      5
+    ],
+    "count": 2187,
+    "differences": 0
+  },
+  "tools": {
+    "sqlite3": "3.54.0 2026-04-09 12:25:13 8fa8248e303219400c646a885e36dfc52eae33d83f4412e3f369b2be5373aapl (64-bit)",
+    "python": "3.14.6",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O"
+  },
+  "failures": []
+}
