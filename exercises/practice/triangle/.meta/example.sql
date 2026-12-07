@@ -1,11 +1,20 @@
+-- A triangle is valid when every side is longer than 0 and any two sides
+-- together are at least as long as the third (see .docs/instructions.md).
+-- Invalid side lengths are FALSE for every property.
+-- After this step, result ISNULL means "valid triangle, not yet classified",
+-- so the three updates below only classify valid triangles.
 UPDATE triangle
 SET
   result = FALSE
 WHERE
-  0 IN (side_a, side_b, side_c)
-  OR side_a + side_b < side_c
-  OR side_b + side_c < side_a
-  OR side_a + side_c < side_b;
+  NOT (
+    side_a > 0
+    AND side_b > 0
+    AND side_c > 0
+    AND side_a + side_b >= side_c
+    AND side_b + side_c >= side_a
+    AND side_a + side_c >= side_b
+  );
 
 UPDATE triangle
 SET
