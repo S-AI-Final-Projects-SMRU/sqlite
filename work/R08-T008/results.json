@@ -1,0 +1,111 @@
+{
+  "config": {
+    "solution": [
+      "luhn.sql"
+    ],
+    "test": [
+      "luhn_test.sql"
+    ],
+    "example": [
+      ".meta/example.sql"
+    ],
+    "editor": [
+      "data.csv"
+    ]
+  },
+  "reference": {
+    "passed": 22,
+    "total": 22
+  },
+  "real_config": {
+    "exit_code": 0,
+    "report": {
+      "exercise": "luhn",
+      "files": [
+        {
+          "role": "solution",
+          "path": "luhn.sql",
+          "resolved": "/Users/samakshsadh/Desktop/sqlite/exercises/practice/luhn/luhn.sql"
+        },
+        {
+          "role": "test",
+          "path": "luhn_test.sql",
+          "resolved": "/Users/samakshsadh/Desktop/sqlite/exercises/practice/luhn/luhn_test.sql"
+        },
+        {
+          "role": "example",
+          "path": ".meta/example.sql",
+          "resolved": "/Users/samakshsadh/Desktop/sqlite/exercises/practice/luhn/.meta/example.sql"
+        },
+        {
+          "role": "editor",
+          "path": "data.csv",
+          "resolved": "/Users/samakshsadh/Desktop/sqlite/exercises/practice/luhn/data.csv"
+        }
+      ],
+      "problems": []
+    }
+  },
+  "fixtures": [
+    {
+      "fixture": "missing reference",
+      "change": "files.example -> .meta/missing-example.sql (no such file)",
+      "exit_code": 1,
+      "expected": [
+        "example",
+        ".meta/missing-example.sql",
+        "missing"
+      ],
+      "problems": [
+        {
+          "role": "example",
+          "path": ".meta/missing-example.sql",
+          "reason": "missing",
+          "detail": "file does not exist"
+        }
+      ]
+    },
+    {
+      "fixture": "missing test",
+      "change": "luhn_test.sql deleted; config unchanged",
+      "exit_code": 1,
+      "expected": [
+        "test",
+        "luhn_test.sql",
+        "missing"
+      ],
+      "problems": [
+        {
+          "role": "test",
+          "path": "luhn_test.sql",
+          "reason": "missing",
+          "detail": "file does not exist"
+        }
+      ]
+    },
+    {
+      "fixture": "outside exercise",
+      "change": "files.example -> ../two-fer/.meta/example.sql (a real file in another exercise)",
+      "exit_code": 1,
+      "expected": [
+        "example",
+        "../two-fer/.meta/example.sql",
+        "parent-traversal"
+      ],
+      "problems": [
+        {
+          "role": "example",
+          "path": "../two-fer/.meta/example.sql",
+          "reason": "parent-traversal",
+          "detail": "path must not contain '..'"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "sqlite3": "3.54.0 2026-04-09 12:25:13 8fa8248e303219400c646a885e36dfc52eae33d83f4412e3f369b2be5373aapl (64-bit)",
+    "python": "3.14.6",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O"
+  },
+  "failures": []
+}
