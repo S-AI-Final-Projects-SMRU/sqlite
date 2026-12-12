@@ -1,0 +1,89 @@
+{
+  "config": {
+    "solution": [
+      "reverse-string.sql"
+    ],
+    "test": [
+      "reverse-string_test.sql"
+    ],
+    "example": [
+      ".meta/example.sql"
+    ]
+  },
+  "operations": [
+    {
+      "n": 5,
+      "rows": 6,
+      "characters_copied": 15
+    },
+    {
+      "n": 11,
+      "rows": 12,
+      "characters_copied": 66
+    },
+    {
+      "n": 8000,
+      "rows": 8001,
+      "characters_copied": 32004000
+    },
+    {
+      "n": 16000,
+      "rows": 16001,
+      "characters_copied": 128008000
+    },
+    {
+      "n": 32000,
+      "rows": 32001,
+      "characters_copied": 512016000
+    }
+  ],
+  "timing": {
+    "startup_median_ms": 5.741,
+    "test_word_median_ms": 0.064,
+    "sizes": [
+      {
+        "n": 8000,
+        "runs_ms": [
+          69.765,
+          71.472,
+          82.595,
+          82.572,
+          82.688
+        ],
+        "median_ms": 82.572
+      },
+      {
+        "n": 16000,
+        "runs_ms": [
+          324.824,
+          267.926,
+          325.012,
+          325.572,
+          303.177
+        ],
+        "median_ms": 324.824,
+        "ratio_vs_previous": 3.93
+      },
+      {
+        "n": 32000,
+        "runs_ms": [
+          1302.725,
+          1072.579,
+          1070.999,
+          1092.956,
+          1072.015
+        ],
+        "median_ms": 1072.579,
+        "ratio_vs_previous": 3.3
+      }
+    ],
+    "repeats": 5
+  },
+  "tools": {
+    "sqlite3": "3.54.0 2026-04-09 12:25:13 8fa8248e303219400c646a885e36dfc52eae33d83f4412e3f369b2be5373aapl (64-bit)",
+    "python": "3.14.6",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+    "machine": "arm64"
+  },
+  "failures": []
+}
