@@ -1,0 +1,53 @@
+{
+  "config": {
+    "solution": [
+      "allergies.sql"
+    ],
+    "test": [
+      "allergies_test.sql"
+    ],
+    "example": [
+      ".meta/example.sql"
+    ],
+    "editor": [
+      "data.csv"
+    ]
+  },
+  "A: reference (lookup table + &)": {
+    "passed": 50,
+    "total": 50
+  },
+  "B: alternative (halving)": {
+    "passed": 50,
+    "total": 50
+  },
+  "comparison": {
+    "inputs": 9216,
+    "differences": [
+      {
+        "A": "list,\"\",256,NULL",
+        "B": "list,\"\",256,\"''\""
+      },
+      {
+        "A": "list,\"\",512,NULL",
+        "B": "list,\"\",512,\"''\""
+      },
+      {
+        "A": "list,\"\",768,NULL",
+        "B": "list,\"\",768,\"''\""
+      }
+    ],
+    "note": "list for scores made only of ignored parts: A gives NULL, B gives ''"
+  },
+  "timing_ms": {
+    "A_median": 3.456,
+    "B_median": 16.03,
+    "runs": 5
+  },
+  "tools": {
+    "sqlite3": "3.54.0 2026-04-09 12:25:13 8fa8248e303219400c646a885e36dfc52eae33d83f4412e3f369b2be5373aapl (64-bit)",
+    "python": "3.14.6",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O"
+  },
+  "failures": []
+}
