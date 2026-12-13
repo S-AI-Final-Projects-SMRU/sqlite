@@ -1,0 +1,120 @@
+{
+  "config": {
+    "solution": [
+      "matching-brackets.sql"
+    ],
+    "test": [
+      "matching-brackets_test.sql"
+    ],
+    "example": [
+      ".meta/example.sql"
+    ],
+    "editor": [
+      "data.csv"
+    ]
+  },
+  "enabled_cases": 20,
+  "runs": [
+    {
+      "run": "reference",
+      "args": [],
+      "exit": 0,
+      "executed": 20,
+      "passed": 20,
+      "failed": []
+    },
+    {
+      "run": "stub",
+      "args": [
+        "--solution",
+        "/Users/samakshsadh/Desktop/sqlite/exercises/practice/matching-brackets/matching-brackets.sql"
+      ],
+      "exit": 1,
+      "executed": 20,
+      "passed": 0,
+      "failed": [
+        "paired square brackets",
+        "empty string",
+        "unpaired brackets",
+        "wrong ordered brackets",
+        "wrong closing bracket",
+        "paired with whitespace",
+        "partially paired brackets",
+        "simple nested brackets",
+        "several paired brackets",
+        "paired and nested brackets",
+        "unopened closing brackets",
+        "unpaired and nested brackets",
+        "paired and wrong nested brackets",
+        "paired and wrong nested brackets but innermost are correct",
+        "paired and incomplete brackets",
+        "too many closing brackets",
+        "early unexpected brackets",
+        "early mismatched brackets",
+        "math expression",
+        "complex latex expression"
+      ]
+    },
+    {
+      "run": "failing reference",
+      "args": [
+        "--solution",
+        "/var/folders/by/_qdnrsq92ll2jsxjk6nvy0ww0000gn/T/tmpmlrrxuqz/failing_reference.sql"
+      ],
+      "exit": 1,
+      "executed": 20,
+      "passed": 18,
+      "failed": [
+        "wrong ordered brackets",
+        "unpaired and nested brackets"
+      ]
+    },
+    {
+      "run": "empty selection",
+      "args": [
+        "--only"
+      ],
+      "exit": 2,
+      "executed": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "run": "one selected case",
+      "args": [
+        "--only",
+        "81ec11da-38dd-442a-bcf9-3de7754609a5"
+      ],
+      "exit": 0,
+      "executed": 1,
+      "passed": 1,
+      "failed": []
+    },
+    {
+      "run": "sql error",
+      "args": [
+        "--solution",
+        "/var/folders/by/_qdnrsq92ll2jsxjk6nvy0ww0000gn/T/tmpmlrrxuqz/syntax_error.sql"
+      ],
+      "exit": 3,
+      "executed": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "run": "writes into exercise (temp copy)",
+      "exit": 4
+    },
+    {
+      "run": "interrupted (SIGTERM)",
+      "exit": 130,
+      "workdir_removed": true
+    }
+  ],
+  "tools": {
+    "sqlite3": "3.54.0 2026-04-09 12:25:13 8fa8248e303219400c646a885e36dfc52eae33d83f4412e3f369b2be5373aapl (64-bit)",
+    "python": "3.14.6",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O"
+  },
+  "failures": []
+}
