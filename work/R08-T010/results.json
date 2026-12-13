@@ -1,0 +1,140 @@
+{
+  "config": {
+    "solution": [
+      "rail-fence-cipher.sql"
+    ],
+    "test": [
+      "rail-fence-cipher_test.sql"
+    ],
+    "example": [
+      ".meta/example.sql"
+    ]
+  },
+  "reference": {
+    "passed": 6,
+    "total": 6
+  },
+  "cases": [
+    {
+      "property": "encode",
+      "msg": "XOXOXOXOXOXOXOXOXO",
+      "rails": 2,
+      "expected": "XXXXXXXXXOOOOOOOOO",
+      "recomputed": "XXXXXXXXXOOOOOOOOO",
+      "per_rail": [
+        9,
+        9
+      ],
+      "ok": true
+    },
+    {
+      "property": "encode",
+      "msg": "WEAREDISCOVEREDFLEEATONCE",
+      "rails": 3,
+      "expected": "WECRLTEERDSOEEFEAOCAIVDEN",
+      "recomputed": "WECRLTEERDSOEEFEAOCAIVDEN",
+      "per_rail": [
+        7,
+        12,
+        6
+      ],
+      "ok": true
+    },
+    {
+      "property": "encode",
+      "msg": "EXERCISES",
+      "rails": 4,
+      "expected": "ESXIEECSR",
+      "recomputed": "ESXIEECSR",
+      "per_rail": [
+        2,
+        3,
+        3,
+        1
+      ],
+      "ok": true
+    },
+    {
+      "property": "decode",
+      "msg": "TEITELHDVLSNHDTISEIIEA",
+      "rails": 3,
+      "expected": "THEDEVILISINTHEDETAILS",
+      "recomputed": "THEDEVILISINTHEDETAILS",
+      "per_rail": [
+        6,
+        11,
+        5
+      ],
+      "ok": true
+    },
+    {
+      "property": "decode",
+      "msg": "EIEXMSMESAORIWSCE",
+      "rails": 5,
+      "expected": "EXERCISMISAWESOME",
+      "recomputed": "EXERCISMISAWESOME",
+      "per_rail": [
+        3,
+        4,
+        4,
+        4,
+        2
+      ],
+      "ok": true
+    },
+    {
+      "property": "decode",
+      "msg": "133714114238148966225439541018335470986172518171757571896261",
+      "rails": 6,
+      "expected": "112358132134558914423337761098715972584418167651094617711286",
+      "recomputed": "112358132134558914423337761098715972584418167651094617711286",
+      "per_rail": [
+        6,
+        12,
+        12,
+        12,
+        12,
+        6
+      ],
+      "ok": true
+    }
+  ],
+  "unspecified": [
+    {
+      "property": "encode",
+      "msg": "HELLO",
+      "rails": 1,
+      "reference_result": "'H'"
+    },
+    {
+      "property": "encode",
+      "msg": "HELLO",
+      "rails": 9,
+      "reference_result": "'HELLO'"
+    },
+    {
+      "property": "encode",
+      "msg": "HELLO",
+      "rails": 0,
+      "reference_result": "'H'"
+    },
+    {
+      "property": "encode",
+      "msg": "WE ARE",
+      "rails": 3,
+      "reference_result": "'WREAE '"
+    },
+    {
+      "property": "encode",
+      "msg": "",
+      "rails": 3,
+      "reference_result": "did not finish within 5 s"
+    }
+  ],
+  "tools": {
+    "sqlite3": "3.54.0 2026-04-09 12:25:13 8fa8248e303219400c646a885e36dfc52eae33d83f4412e3f369b2be5373aapl (64-bit)",
+    "python": "3.14.6",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O"
+  },
+  "failures": []
+}
